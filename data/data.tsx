@@ -179,7 +179,7 @@ export const collections: CollectionItemProps[] = [
   {
     year: "2025",
     title: "Cosmetic store",
-    url: "/images/Cosmetic.jpg",
+    url: "/images/cosmetic.jpg",
     categories: "COLLECTIONS / DESIGN / WEDDING",
   },
   {
